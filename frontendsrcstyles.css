@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f7fb; }
+.container { max-width: 900px; margin: 30px auto; padding: 20px; background: #fff; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+input, textarea, select, button { display: block; width: 100%; margin: 8px 0; padding: 10px; box-sizing: border-box; }
+.nav { display:flex; justify-content:space-between; align-items:center; }
+.task { border:1px solid #eee; padding:10px; margin-bottom:8px; border-radius:6px; }
+.small { font-size: 0.9rem; color:#666; }
+.flex { display:flex; gap:8px; }
+.btn { cursor:pointer; }
